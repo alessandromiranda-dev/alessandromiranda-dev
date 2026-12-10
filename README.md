@@ -1,21 +1,24 @@
 # Olá, eu sou o Alessandro 👋
 
 Tecnólogo em Análise e Desenvolvimento de Sistemas, de Agrolândia/SC.
-Estudando **aplicações com IA de forma segura**: Python, LLMs e AppSec.
+Trabalho no TI de uma empresa (e-mail, DNS e suporte aos computadores) e estudo **aplicações com IA de forma segura**: Python, LLMs e AppSec.
 
-Aqui ficam os projetos que construo enquanto aprendo. Vários foram feitos com a ajuda de IA (Claude Code), e em cada um eu conto o que pratiquei e o que aprendi.
+Aqui ficam os projetos que construo enquanto aprendo. Vários foram feitos com a ajuda de IA (Claude Code): eu defino o que o projeto precisa, reviso, testo e conto em cada README o que pratiquei.
 
-## 🚀 Projeto em destaque
+🌐 **Portfólio:** [alessandromiranda-dev.github.io](https://alessandromiranda-dev.github.io)
+
+## 🚀 Projetos
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [💸 Giro: Finanças Pessoais](https://github.com/alessandromiranda-dev/giro-financas) | App de finanças instalável (PWA + Android): dívidas, metas, sobras e guia SPC/Serasa. [Demo](https://alessandromiranda-dev.github.io/giro-financas/) | React, TypeScript, Vite, Tailwind, Dexie, Vitest, Capacitor |
+| [💸 Giro: Finanças Pessoais](https://github.com/alessandromiranda-dev/giro-financas) | App de finanças instalável (PWA + Android): dívidas, metas, sobras e guia SPC/Serasa. 65 testes automatizados e publicação por CI/CD. [Ver demo](https://alessandromiranda-dev.github.io/giro-financas/) | React, TypeScript, Vite, Tailwind, Dexie, Vitest, Capacitor |
+| [🐍 Python Estudos](https://github.com/alessandromiranda-dev/python-estudos) | Exercícios de Python escritos à mão, sem IA, do Curso em Vídeo | Python |
 
 ## 📚 Estudando agora
 
-- Python (lógica e exercícios no repositório `python-estudos`)
+- Python: lógica e exercícios (Curso em Vídeo, Mundo 1)
 - Fundamentos de cibersegurança (TryHackMe)
-- IA generativa e boas práticas de segurança para LLMs (OWASP Top 10 for LLM)
+- IA generativa e segurança para LLMs (OWASP Top 10 for LLM)
 
 ## 🛠️ Ferramentas que já usei nos projetos
 
